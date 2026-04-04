@@ -1,7 +1,7 @@
 {
   "name": "hardhat-project",
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^2.0.2",
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
     "@nomiclabs/hardhat-etherscan": "^3.1.7",
     "hardhat": "^2.14.1"
   },
@@ -13,6 +13,6 @@
     "@solar-republic/neutrino": "^1.0.8",
     "dotenv": "^16.4.5",
     "secure-random": "^1.1.2",
-    "ethers": "^5.7.2"
+    "ethers": "^5.8.0"
   }
 }
