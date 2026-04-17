@@ -19,8 +19,8 @@
     "secure-random": "^1.1.2"
   },
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^2.0.2",
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
     "@nomiclabs/hardhat-etherscan": "^3.1.7",
-    "hardhat": "^2.14.1"
+    "hardhat": "^3.4.0"
   }
 }
